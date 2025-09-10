@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Company Profile</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#vision">Vision & Mission</a></li>
+      <li><a href="#profile">Our Profile</a></li>
+      <li><a href="#contact">Message Us</a></li>
+    </ul>
+  </nav>
+
+  <!-- Banner -->
+  <section id="home" class="banner">
+    <h1 id="welcome"></h1>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About the Company</h2>
+    <p>Isi deskripsi perusahaan di sini.</p>
+  </section>
+
+  <!-- Vision & Mission -->
+  <section id="vision">
+    <h2>Vision & Mission</h2>
+    <p>Isi visi dan misi perusahaan di sini.</p>
+  </section>
+
+  <!-- Our Profile -->
+  <section id="profile">
+    <h2>Our Profile</h2>
+    <div class="team">
+      <div class="member">John</div>
+      <div class="member">Betty</div>
+      <div class="member">Sandra</div>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section id="contact">
+    <h2>Message Us</h2>
+    <form id="messageForm">
+      <label>Name: <input type="text" id="name" required></label><br>
+      <label>Email: <input type="email" id="email" required></label><br>
+      <label>Phone: <input type="tel" id="phone" required></label><br>
+      <label>Message: <textarea id="message" required></textarea></label><br>
+      <button type="submit">Send</button>
+    </form>
+    <div id="formResult"></div>
+  </section>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
